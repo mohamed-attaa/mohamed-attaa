@@ -16,8 +16,8 @@ Hi, I'm Mohamed Atta, a full-stack web developer based in Assiut, Egypt. I build
 | Neumatic | German industrial company website | [neumaticgmbh.de](https://neumaticgmbh.de) |
 | Hubway | Logistics company website, Saudi Arabia | [hubway.sa](https://hubway.sa) |
 | Al-Bushra | Educational platform website | [albushraedu.com](https://albushraedu.com) |
-| Najeh | Arabic kids' learning platform front end | [demo](https://platform093.vercel.app) |
-| Learnix | Math learning platform front end | [demo](https://platform0-seven.vercel.app) |
+| Najeh | Arabic kids' learning platform front end | [platform093.vercel.app](https://platform093.vercel.app) |
+| Learnix | Math learning platform front end | [platform0-seven.vercel.app](https://platform0-seven.vercel.app) |
 | CodiCall | Full-stack app from my time at Codical (private repo) | — |
 
 ## Tech
