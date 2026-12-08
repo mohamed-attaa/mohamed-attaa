@@ -1,52 +1,41 @@
+# Mohamed Atta — Full-Stack Web Developer
 
-👋 Hi! I’m Mohamed Atta, a Full-Stack Software Developer and Flutter Developer with a strong background in Business Information Systems (BIS).
+Hi, I'm Mohamed Atta, a full-stack web developer based in Assiut, Egypt. I build websites and web applications with **React** on the front end and **PHP/Laravel** or **Node.js** with **MySQL** on the back end. I'm in my final year of Business Information Systems (BIS), and I've delivered sites for clients in the UK, Germany, Saudi Arabia and Egypt.
 
-I specialize in building modern web applications and mobile apps, working across both frontend and backend development. I build responsive, user-friendly, scalable, and high-performance applications.
+## What I do
+- Client websites and landing pages, responsive and bilingual (Arabic RTL + English)
+- Web applications and dashboards with React and a PHP/Laravel or Node.js back end
+- Front-end development in HTML, CSS and JavaScript
+- Mobile app work in Flutter on team projects
 
-My backend development focuses on C# and .NET, including building REST APIs, authentication systems, database integrations, and complete backend solutions.
+## Selected work
 
-I also use Flutter and Dart to develop cross-platform mobile applications for Android and iOS.
+| Project | What it is | Live |
+| --- | --- | --- |
+| Corexion | Company website | [corexion.uk](https://corexion.uk) |
+| Neumatic | German industrial company website | [neumaticgmbh.de](https://neumaticgmbh.de) |
+| Hubway | Logistics company website, Saudi Arabia | [hubway.sa](https://hubway.sa) |
+| Al-Bushra | Educational platform website | [albushraedu.com](https://albushraedu.com) |
+| Najeh | Arabic kids' learning platform front end | [demo](https://platform093.vercel.app) |
+| Learnix | Math learning platform front end | [demo](https://platform0-seven.vercel.app) |
+| CodiCall | Full-stack app from my time at Codical (private repo) | — |
 
-My goal is to develop reliable and innovative websites, web applications, and mobile applications while maintaining clean code, performance, security, and a great user experience.
+## Tech
 
-
-## ⚡ Technologies
-
-### Frontend
 ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-black?style=flat-square&logo=javascript)
 ![React](https://img.shields.io/badge/-React-black?style=flat-square&logo=react)
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-563D7C?style=flat-square&logo=bootstrap)
-![Tailwind CSS](https://img.shields.io/badge/-Tailwind%20CSS-38B2AC?style=flat-square&logo=tailwind-css)
-
+![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/-Express.js-000000?style=flat-square&logo=express&logoColor=white)
-![REST API](https://img.shields.io/badge/-REST%20API-02569B?style=flat-square)
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-
-
-### Database & Tools
-![SQL Server](https://img.shields.io/badge/-SQL%20Server-CC2927?style=flat-square&logo=microsoft-sql-server&logoColor=white)
+![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![C#](https://img.shields.io/badge/-C%23-239120?style=flat-square&logo=c-sharp&logoColor=white)
+![Flutter](https://img.shields.io/badge/-Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![Git](https://img.shields.io/badge/-Git-black?style=flat-square&logo=git)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github)
-![Docker](https://img.shields.io/badge/-Docker-black?style=flat-square&logo=docker)
 
+## Get in touch
 
-## 🚀 What I Build
-
-- 🌐 Business Websites
-- 💻 Full-Stack Web Applications
-- 📱 Flutter Mobile Applications
-- 🎓 Educational Platforms
-- 🛒 E-commerce Systems
-- 🔐 Authentication & Authorization Systems
-- 🔌 REST APIs with ASP.NET Core
-- 📊 Admin Dashboards & Management Systems
-
-
-## 📊 GitHub Stats
-
-![Github Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&count_private=true&show_icons=true&include_all_commits=true)
+- LinkedIn: [mohamed-a-atta](https://www.linkedin.com/in/mohamed-a-atta-113b95360)
+- WhatsApp: [+20 115 314 6550](https://wa.me/201153146550)
+- Mostaql: [mostaql.com/u/Mohamedatta6550](https://mostaql.com/u/Mohamedatta6550)
